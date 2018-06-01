@@ -78,6 +78,10 @@
     <Compile Include="UI\CustomTimeBar.cs" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\Redirection\Redirection.csproj">
+      <Project>{7dcc08ef-dc85-47a4-bd6f-79fc52c7ef13}</Project>
+      <Name>Redirection</Name>
+    </ProjectReference>
   </ItemGroup>
   <ItemGroup>
     <AdditionalFiles Include="..\BuildEnvironment\stylecop.json">
